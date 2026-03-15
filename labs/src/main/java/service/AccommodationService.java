@@ -14,7 +14,7 @@ public interface AccommodationService {
     Accommodation findById(Long id);
 
     @Transactional
-    Accommodation save(Long accommodation);
+    Accommodation save(Accommodation accommodation);
 
     Accommodation update(Long id, @Valid CreateAccommodationDto updateAccommodationDto);
 

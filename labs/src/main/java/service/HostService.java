@@ -2,6 +2,7 @@ package service;
 
 import dto.CreateHostDto;
 import jakarta.validation.Valid;
+import model.Country;
 import model.Host;
 
 import java.util.List;
@@ -12,9 +13,9 @@ public interface HostService {
 
     model.Host findById(Long id);
 
-    model.Host create(@Valid CreateHostDto host);
+    model.Host create(@Valid CreateHostDto host , Country country);
 
-    Optional<model.Host> update(Long id, @Valid CreateHostDto host);
+    Optional<model.Host> update(Long id, @Valid CreateHostDto host, Country country);
 
     Optional<Host> delete(Long id);
 }

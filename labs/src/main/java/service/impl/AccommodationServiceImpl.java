@@ -35,8 +35,8 @@ public class AccommodationServiceImpl implements AccommodationService {
 
     @Override
     @Transactional
-    public Accommodation save(Long accommodation) {
-        return accommodationRepo.save(accommodation);
+    public Accommodation save(Accommodation accommodation) {
+        return this.accommodationRepo.save(accommodation);
     }
 
     @Override
